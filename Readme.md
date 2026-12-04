@@ -21,7 +21,7 @@
 
 ### 🚀 Professional Philosophy
 
-**I make complicated things feel obvious.** One year of professional product ownership at Jiva, backed by independent building since 2021.
+**I make complicated things feel obvious.** One year of professional product ownership, backed by independent building since 2021.
 
 - **Engineering mindset:** I enjoy the messy middle between a strange problem and a useful product—reading the system, finding its shape, and carrying the solution through release.
 - **Security by default:** Reverse engineering and security research are not a separate hat; they change how I design, debug, and evaluate trust boundaries.
@@ -82,7 +82,6 @@
 
 ### 🎨 Selected Product Work
 
-- **[Jiva — AI Reading Platform](https://codeturbulent.github.io/#experience)** — Took over an agency handoff and owned the Flutter app, real-time backend, AI features, Firebase services, AWS infrastructure, and deployment. Private codebase; the engineering story is on my portfolio.
 - **[CSV to Playlist](https://codeturbulent.github.io/Csvtoplaylist/)** — Browser-based track matching with concurrent resolution, explainable confidence scoring, preview-based correction, and OAuth playlist creation.
 - **[Libmanagement](https://github.com/Omnori/Libmanagement)** — Role-based study-hub operations covering students, seats, shifts, billing cycles, receipts, reminders, notices, and exports.
 - **[PomoInfinity](https://github.com/Omnori/PomoInfinity)** — Persistent Manifest V3 focus timer with queued work/break cycles, notifications, and local analytics.
@@ -102,7 +101,7 @@
 
 ### 🧭 Experience Snapshot
 
-- **Software Engineer, Jiva** — June 2025 to July 2026. Sole engineer for an AI-integrated reading app; owned application, backend, infrastructure, and release workflows.
+- **Software Engineer, AI reading startup** — June 2025 to July 2026. Sole engineer for an AI-integrated reading app; owned application, backend, infrastructure, and release workflows.
 - **Builder, Omnori** — 2025 to present. Shipping focused browser, desktop, and community productivity tools.
 - **B.Tech in Computer Science, BBAU Lucknow** — 2024 to expected July 2028.
 - **Independent builder** — 2021 to present. Started with HTML/CSS, then followed curiosity through Flutter, Linux, cloud, automation, and security.
