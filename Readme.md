@@ -1,9 +1,9 @@
 <div align="center">
   <img src="https://codeturbulent.github.io/assets/images/optimized/logo-color.webp" width="76" height="76" alt="CodeTurbulent logo">
   <h1>Himanshu Yadav</h1>
-  <p><strong>Full-stack product engineer · Security-minded builder</strong></p>
+  <p><strong>Complicated things, made to feel obvious.</strong></p>
   <p>
-    I turn ambiguous ideas into useful software across mobile, web, cloud, and systems.<br>
+    Full-stack product engineer working across mobile, web, cloud, and security.<br>
     Previously the sole engineer at <strong>Jiva</strong>; building independently since 2021.
   </p>
   <p>
@@ -25,7 +25,7 @@
 | ----------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
 | Flutter apps, responsive web products, browser extensions, and real-time Node.js services | Reverse engineering, security research, database design, debugging, and automation | Cloud infrastructure, CI/CD, pragmatic documentation, and ownership beyond the first release |
 
-My professional experience is concentrated rather than inflated: **one intense year owning a startup product end to end**, backed by years of independent products, client launches, and technical exploration.
+**One year of professional product ownership**, backed by independent building since 2021: products, client launches, and technical exploration.
 
 ## Selected work
 
