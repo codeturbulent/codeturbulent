@@ -1,67 +1,81 @@
-# 💻 Himanshu Yadav | @CodeTurbulent
-### Software Engineer • UI UX • Security-Minded Architect
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Experience-4+%20Years-6E56AF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Environment-Arch%20%7C%20Neovim-3D78D8?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Focus-Mid--Level%20Engineering-208E4E?style=for-the-badge" />
-</p>
-
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/codeturbulent) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/codeturbulent) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/codeturbulent) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:codeturbulent@gmail.com) 
-
----
-
-### 🚀 Professional Philosophy
-I bridge the gap between complex system logic and intuitive user interfaces. With **3+ years of experience** across Web and Flutter ecosystems, I focus on building tools that are high-performance, cost-effective, and secure by design.
-
-* **Engineering Mindset:** I treat coding like Minecraft Redstone—connecting intricate logic gates to build something larger than the sum of its parts.
-* **Security-First:** My active interest in Cybersecurity ensures I don't just build for functionality; I build for resilience.
-* **The Toolbox:** I thrive in a Linux environment (**ZorinOS**), moving fast with **Neovim** and **Thorium**, while leveraging **InfinityFree** for production-grade staging.
-
----
-# 💻 Tech Stack:
-
-> **Languages & Scripting**
-
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white)
-
-> **Frontend & Mobile**
-
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Krita](https://img.shields.io/badge/Krita-203759?style=for-the-badge&logo=krita&logoColor=EEF37B)
-
-> **Backend & Cloud**
-
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white)
-
-> **Databases & Tools**
-
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
----
-
-### 🏗️ Current Focus & Active Labs
-*Pushing the boundaries of browser utility and cross-platform performance.*
-
-* **[BuildInfinity8](https://github.com/Buildinfinity8)**: Developing a suite of high-utility **Chrome Extensions** to optimize web productivity.
-* **[YetriMusic](https://github.com/codeturbulent/YetriMusic)**: An upcoming Flutter-based music ecosystem designed for global accessibility.
+<div align="center">
+  <img src="https://codeturbulent.github.io/assets/images/optimized/logo-color.webp" width="76" height="76" alt="CodeTurbulent logo">
+  <h1>Himanshu Yadav</h1>
+  <p><strong>Full-stack product engineer · Security-minded builder</strong></p>
+  <p>
+    I turn ambiguous ideas into useful software across mobile, web, cloud, and systems.<br>
+    Previously the sole engineer at <strong>Jiva</strong>; building independently since 2021.
+  </p>
+  <p>
+    <a href="https://codeturbulent.github.io"><strong>Portfolio</strong></a> ·
+    <a href="https://www.linkedin.com/in/codeturbulent">LinkedIn</a> ·
+    <a href="mailto:codeturbulent@gmail.com">Email</a>
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/Open_to-Full--time_%2B_Select_Freelance-c8fa72?style=flat-square&labelColor=080b09" alt="Open to full-time roles and select freelance projects">
+    <img src="https://img.shields.io/badge/Based_in-Lucknow%2C_India-080b09?style=flat-square" alt="Based in Lucknow, India">
+  </p>
+</div>
 
 ---
 
-### 🎨 UI/UX & Functional Showcase
-*A selection of projects demonstrating interface precision and integrated functionality.*
+## What I bring
 
-* **[Imperial-Feasta](https://github.com/codeturbulent/Imperial-feasta)**: Full-stack registration portal with **Firebase** and **Paytm** integration.
-* **[Lilbud](https://github.com/codeturbulent/Lilbud)**: A hardware-software hybrid concept for QR-based asset recovery.
-* **[QR Engine](https://github.com/codeturbulent/QR)**: Static-web tool for custom QR generation and decoding.
-* **[Sweta Public School](https://github.com/codeturbulent/swetapublicschool)**: A complete institutional website—my debut project in professional web deployment.
-* **Go-With-Marine**: Specialized educational platform for marine studies (UI/UX focus).
+| Product engineering                                                                       | Systems thinking                                                                   | Delivery                                                                                     |
+| ----------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| Flutter apps, responsive web products, browser extensions, and real-time Node.js services | Reverse engineering, security research, database design, debugging, and automation | Cloud infrastructure, CI/CD, pragmatic documentation, and ownership beyond the first release |
+
+My professional experience is concentrated rather than inflated: **one intense year owning a startup product end to end**, backed by years of independent products, client launches, and technical exploration.
+
+## Selected work
+
+| Project                                                                       | What I did                                                                                                                                                                                  | Stack                                    |
+| ----------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------- |
+| **[Jiva — AI reading platform](https://codeturbulent.github.io/#experience)** | Took over an agency handoff and owned the Flutter app, real-time backend, AI features, Firebase services, AWS infrastructure, and deployment. Private codebase.                             | Flutter · Node.js · WebSockets · AWS     |
+| **[Soren](https://github.com/Omnori/Soren)**                                  | Built a stateful Discord and Notion operations assistant with FTS5 workspace retrieval, tool-using AI workflows, encrypted tenant credentials, and speaker-attributed meeting intelligence. | Node.js · SQLite · Discord.js · LLM APIs |
+| **[WebRift](https://github.com/codeturbulent/WebRift)**                       | Built a Material 3 Android web-app container with per-site Chromium storage isolation, biometric access controls, granular WebView policies, and tracker blocking.                          | Kotlin · Android · WebView               |
+| **[Nori Cam](https://github.com/Omnori/Nori-V-Cam)**                          | Built a Manifest V3 virtual camera with local WebRTC/WebCodecs processing, on-device person segmentation, branding, lighting, and overlay controls.                                         | JavaScript · WebRTC · MediaPipe          |
+| **[CSV to Playlist](https://codeturbulent.github.io/Csvtoplaylist/)**         | Built a backend-free CSV-to-YouTube workspace with concurrent track resolution, explainable match scoring, preview-based correction, and OAuth playlist creation.                           | JavaScript · YouTube API · OAuth 2.0     |
+| **[Libmanagement](https://github.com/Omnori/Libmanagement)**                  | Developed a role-based study-hub operations system covering students, seats, shifts, billing cycles, receipts, reminders, notices, and exports.                                             | Node.js · Express · EJS · Firestore      |
+
+### More from the workbench
+
+- **[PomoInfinity](https://github.com/Omnori/PomoInfinity)** — Persistent MV3 focus timer with queued work/break cycles and local analytics.
+- **[Railway Management System](https://github.com/codeturbulent/railway-management-system)** — Normalized database design, verified SQL documentation, and a PHP/PDO booking prototype.
+- **[CSV to Playlist](https://codeturbulent.github.io/Csvtoplaylist/)** — Browser-based track matching, preview-based correction, and OAuth playlist creation.
+- **[QR Engine](https://codeturbulent.github.io/QR/)** — Styled QR generation, URL-driven embeds, and camera/image scanning.
+- **[Dark Moon](https://github.com/Omnori/Dark-moon)** and **[Nori Scrapes Images](https://github.com/Omnori/Nori-Scraps-image)** — Cross-platform monitor control and storefront image extraction.
+- **[Client launches](https://github.com/codeturbulent/freelance-projects)** — School, NGO, education, event, and local-business websites.
+
+## Toolbox
+
+- **Languages:** JavaScript · Dart · Python · C# · C++ · C · Java · SQL · Shell
+- **Product:** Flutter · Node.js · Express · WebSockets · HTML/CSS · Chrome Extensions · Kotlin
+- **Infrastructure:** AWS · Firebase · GitHub Actions · Linux · Nginx · Cloudflare
+- **Data:** MySQL · MongoDB · Supabase
+- **Practices:** System design · API integration · AI features · Reverse engineering · Debugging · Technical documentation
+
+## Experience snapshot
+
+- **Software Engineer, Jiva** (June 2025 to July 2026): Sole engineer for an AI-integrated reading app; owned application, backend, infrastructure, and release workflows.
+- **Builder, Omnori** (2025 to present): Shipping a family of focused browser, desktop, and community productivity tools.
+- **B.Tech in Computer Science, BBAU Lucknow** (2024 to expected July 2028).
+- **Independent builder** (2021 to present): Started with HTML/CSS, then followed curiosity through Flutter, Linux, cloud, automation, and security.
+
+## How I work
+
+1. **Read the system before changing it.** Understand the constraints and the people behind them.
+2. **Make the smallest useful thing real.** A shipped feedback loop beats a perfect imaginary architecture.
+3. **Automate the repeated parts.** Save attention for problems that actually need it.
+4. **Leave things clearer.** Better names, useful docs, and fewer surprises for the next engineer.
+
+## Beyond the editor
+
+I’m from Farrukhabad, currently based in Lucknow. I spend my spare time on CTFs, open-source exploration, Linux customization, and understanding how software behaves below the UI. I speak English, Hindi, and Japanese.
 
 ---
 
-### ⚙️ System Exploration
-* **[Shell-Scripts](https://github.com/codeturbulent/shell-scripts)**: My repository of custom automation scripts for Linux optimization.
-* **[Learning-Canvas](https://github.com/codeturbulent/learning-canwas)**: Deep-dive into rendering logic and creative coding.
-
----
-
-*"Working calmly to deliver finished products that solve real-world problems."*
+<div align="center">
+  <p><strong>Have a hard problem? Let’s make it feel simple.</strong></p>
+  <p><a href="mailto:codeturbulent@gmail.com">codeturbulent@gmail.com</a> · <a href="https://codeturbulent.github.io/#contact">Start a conversation</a></p>
+</div>
