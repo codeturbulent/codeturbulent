@@ -1,6 +1,6 @@
 # 💻 Himanshu Yadav | @CodeTurbulent
 
-### Full-Stack Product Engineer • Security-Minded Builder • Occasional Overthinker
+### Open-Source Tinkerer • Community Builder • Occasional Overthinker
 
 <p align="left">
   <img src="https://img.shields.io/badge/Building_Since-2021-6E56AF?style=for-the-badge" alt="Building since 2021" />
@@ -19,9 +19,9 @@
 
 ---
 
-### 🚀 Professional Philosophy
+### 🛠️ Why I Build
 
-**I make complicated things feel obvious.** One year of professional product ownership, backed by independent building since 2021.
+**I build useful things, then share the source.** One year of professional product ownership, backed by independent building since 2021.
 
 - **Engineering mindset:** I enjoy the messy middle between a strange problem and a useful product—reading the system, finding its shape, and carrying the solution through release.
 - **Security by default:** Reverse engineering and security research are not a separate hat; they change how I design, debug, and evaluate trust boundaries.
@@ -80,7 +80,7 @@
 
 ---
 
-### 🎨 Selected Product Work
+### 🎨 Things I’ve Made
 
 - **[CSV to Playlist](https://codeturbulent.github.io/Csvtoplaylist/)** — Browser-based track matching with concurrent resolution, explainable confidence scoring, preview-based correction, and OAuth playlist creation.
 - **[Libmanagement](https://github.com/Omnori/Libmanagement)** — Role-based study-hub operations covering students, seats, shifts, billing cycles, receipts, reminders, notices, and exports.
@@ -90,7 +90,7 @@
 
 ---
 
-### ⚙️ Systems, Security & Client Work
+### 🧪 Experiments, Security & Client Work
 
 - **[Acer One 8 Research](https://github.com/codeturbulent/Acerone8_)** — Authorized low-level Android firmware and recovery research, including partition preservation and reproducible Magisk workflows.
 - **[Railway Management System](https://github.com/codeturbulent/railway-management-system)** — Normalized database design, verified SQL documentation, and a PHP/PDO booking prototype.
@@ -99,7 +99,7 @@
 
 ---
 
-### 🧭 Experience Snapshot
+### 🧭 The Long Version
 
 - **Software Engineer, AI reading startup** — June 2025 to July 2026. Sole engineer for an AI-integrated reading app; owned application, backend, infrastructure, and release workflows.
 - **Builder, Omnori** — 2025 to present. Shipping focused browser, desktop, and community productivity tools.
@@ -108,7 +108,7 @@
 
 ---
 
-### 🤝 How I Work
+### 🤝 How I Like to Build
 
 1. **Read the system before changing it.** Understand the constraints and the people behind them.
 2. **Make the smallest useful thing real.** A shipped feedback loop beats an imaginary perfect architecture.
@@ -129,6 +129,6 @@ From Farrukhabad, currently based in Lucknow. I spend spare time on CTFs, open-s
 
 [Portfolio](https://codeturbulent.github.io) · [Email](mailto:codeturbulent@gmail.com) · [LinkedIn](https://www.linkedin.com/in/codeturbulent)
 
-_Working calmly to deliver finished products that solve real-world problems._
+_Built in the open, with too many tabs and a soft spot for the people who use it._
 
 </div>
